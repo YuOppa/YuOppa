@@ -12,21 +12,14 @@ healthcare technology, and full-stack development.
 
 ## Education
 
-🎓 Georgia Institute of Technology
-- Master of Science in Computer Science
+- Georgia Institute of Technology - Master of Science in Computer Science
+- Baylor University - B.B.A. in Management Information Systems
 
 ## Technical Skills
 - **Languages:** Java, Python, C#, C++, JavaScript, SQL, R, Lua
 - **Development:** REST APIs, HAPI FHIR, Streamlit, Maven, JUnit, Unity
 - **Data & Analytics:** pandas, NumPy, PyTorch, PostgreSQL, SQLite
 - **Tools:** Git, Docker, VS Code, IntelliJ, Eclipse, NetBeans, Figma
-
-**Areas of Interest**
-- Software Engineering
-- Artificial Intelligence
-- Full-Stack Development
-- Data Analysis and Visualization
-- Human-Computer Interaction
 
 ## Featured Projects
 
