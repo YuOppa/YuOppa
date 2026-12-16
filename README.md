@@ -16,15 +16,10 @@ healthcare technology, and full-stack development.
 - Master of Science in Computer Science
 
 ## Technical Skills
-
-**Languages**
-- Python, Java, JavaScript, SQL, C++
-
-**Frameworks & Technologies**
-- Streamlit, REST APIs, FHIR, Arduino, NetLogo
-
-**Tools & Platforms**
-- Git, GitHub, Docker, VS Code, Railway
+- **Languages:** Java, Python, C#, C++, JavaScript, SQL, R, Lua
+- **Development:** REST APIs, HAPI FHIR, Streamlit, Maven, JUnit, Unity
+- **Data & Analytics:** pandas, NumPy, PyTorch, PostgreSQL, SQLite
+- **Tools:** Git, Docker, VS Code, IntelliJ, Eclipse, NetBeans, Figma
 
 **Areas of Interest**
 - Software Engineering
@@ -35,35 +30,23 @@ healthcare technology, and full-stack development.
 
 ## Featured Projects
 
-### Clinical Trial Matching Application
-A healthcare application designed to identify potential clinical
-trials for patients using synthetic patient records and automated
-eligibility matching.
-
-- Developed the Streamlit frontend and user interface.
-- Collaborated on frontend and backend integration.
-- Implemented patient search, trial exploration, and detailed views.
-
-**Technologies:** Python, Streamlit, Docker, FHIR
-
-### NetLogo Historical Battle Simulation
-An agent-based simulation exploring historical battle scenarios
-through computational modeling and data visualization.
-
-**Technologies:** NetLogo, Python, Matplotlib
-
-### Arduino Lighting and Sound Prototypes
-A collection of interactive embedded systems projects incorporating
-LED lighting, sensors, joystick inputs, and sound generation.
-
-**Technologies:** Arduino, C++, Embedded Systems
-
-### Personal Portfolio Website
-A responsive portfolio website showcasing my software engineering
-projects, professional experience, and technical background.
+- **Clinical Trial Matching Application** — Patient and clinical
+  trial matching using Python, Streamlit, Docker, and FHIR APIs.
+- **Java Development & Debugging** — Java resource processing,
+  unit testing, and debugging with HAPI FHIR and Maven.
+- **Clinical Data Processing** — Healthcare data extraction,
+  preprocessing, and machine learning feature preparation.
+- **Relational Database Design** — Database normalization,
+  SQL queries, and relational data modeling.
+- **Mobile Development** — Interactive physics-based game
+  development using Lua, Solar2D, and JavaScript.
+- **NetLogo Historical Battle Simulation** — Agent-based
+  modeling and computational simulation.
+- **Arduino Prototypes** — Interactive embedded systems
+  incorporating lighting, sensors, and sound.
 
 ## Connect With Me
 
-- [Portfolio Website]()
+- [Portfolio Website](https://yuhang-li-portfolio.com/)
 - [LinkedIn](www.linkedin.com/in/yuhang-li-780456192)
 - [Email](Yuhangli1999@gmail.com)
