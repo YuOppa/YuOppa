@@ -37,9 +37,3 @@ healthcare technology, and full-stack development.
   modeling and computational simulation.
 - **Arduino Prototypes** — Interactive embedded systems
   incorporating lighting, sensors, and sound.
-
-## Connect With Me
-
-- [Portfolio Website](https://yuhang-li-portfolio.com/)
-- [LinkedIn](www.linkedin.com/in/yuhang-li-780456192)
-- [Email](Yuhangli1999@gmail.com)
